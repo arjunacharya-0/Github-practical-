@@ -1,0 +1,10 @@
+git init 
+git add <filename>
+git status
+git add . or fit add <filename> ---> changes stage
+git status
+git commit -m"chnages commit"          ----> stage changes local .git repo
+git branch "branch name"
+git branch 
+git branch -m"change branch name "
+
